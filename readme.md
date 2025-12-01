@@ -1,4 +1,4 @@
-# go aws lambda template for awa websocket gateway apis.
+# go / aws lambda template for aws websocket gateway apis.
 
 > Just some example code. 
 
