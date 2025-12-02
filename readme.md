@@ -6,6 +6,8 @@
 
 > run build.sh zip file containing a binary that could potentially be deployed to aws lambda
 
+[text](MIT.md)
+
 ## Build Setup
 
 ```bash
